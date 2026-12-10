@@ -5,10 +5,41 @@
     --design-green: #4F6642;
     --text-brown: #2B2118;
     --background-cream: #F2EADC;
+
     --header-font: 'Fraunces', 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     --body-font: 'Plus Jakarta Sans', Tahoma, Geneva, Verdana, sans-serif;
 
+    --h1-font-size: clamp(1.2rem, 1vw, 1.75rem);
+    --h2-font-size: clamp(1rem, 1vw, 1.6rem);
+    --btn-font-size: clamp(0.8rem, 0.5vw, 1.2rem);
 
+    --spacing-main: clamp(1.25rem, 2vw, 2.5rem);
+    --spacing-card: clamp(1rem, 1.8vw, 2rem);
+    --spacing-gap: clamp(0.5rem, 1vw, 1rem);
+
+    --stripe-width: clamp(8px, 2.5vw, 14px);
+    --stripe-offset: clamp(0.75rem, 4vw, 2rem);
+    --stripes-end: calc(var(--stripe-offset) + var(--stripe-width) * 3);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--stripe-offset);
+    width: calc(var(--stripe-width) * 3);
+    background: linear-gradient(
+        to right,
+        var(--design-green)  0 33.33%,
+        var(--design-orange) 33.33% 66.66%,
+        var(--design-yellow) 66.66% 100%
+    );
+    z-index: 10;
 }
 
 html {
@@ -18,20 +49,23 @@ html {
 
 h1 {
     color: var(--background-cream);
-    font-size: 1.2rem;
+    font-size: var(--h1-font-size);
     font-family: var(--header-font);
-    padding-left: 1rem;
+    padding-left: calc(var(--stripes-end) + 1rem);
 }
 
 main, h2 {
     font-family: var(--body-font);
 }
 
-.projects {
+main {
+    padding: var(--spacing-main);
+    padding-left: calc(var(--stripes-end) + var(--spacing-main));
 }
 
-main {
-    padding: 2.5rem;
+body {
+    position: relative;
+    margin: 0;
 }
 
 header {
@@ -42,33 +76,34 @@ header {
 
 .logo {
     position: absolute;
+    transform: translateY(30%);
+    width: 100px;
+    height: 100px;
     right: 10px;
-    bottom: 0;
-    transform: translateY(50%);
-    width: 150px;
-    height: 150px;
 }
 
-.project-card {
-        box-shadow: 
+.project-card, .document-card {
+    box-shadow: 
         5px 5px 0 0 var(--design-brown),
         10px 10px 0 0 var(--design-orange),
         15px 15px 0 0 var(--design-yellow);
-        margin-bottom: 2rem;
+    margin-bottom: 2rem;
+    padding: var(--spacing-card);
 }
 
-.project-card, main img {
+.project-card, .document-card, main img {
     border: 3px solid var(--design-brown);
     border-radius: 20px;
 }
 
-img {
-    width: 160px;
+section img {
+    max-width: 100%;
+    height: auto;
 }
 
 ul {
     display: flex;
-    gap: 1rem;
+    gap: var(--spacing-gap);
     list-style: none;
     padding: 0;
 }
@@ -81,24 +116,28 @@ ul {
     color: var(--design-orange);
 }
 
-.project-card {
-    padding: 2rem 2rem;
-}
-
-.live-btn {
+.large-btn {
     background-color: var(--design-orange);
     color: var(--background-cream);
+    font-size: var(--btn-font-size);
+    box-shadow: 4px 4px 0 0 var(--design-brown);
     text-decoration: none;
     border: 3px solid var(--design-brown);
     border-radius: 10px;
     padding: 5px 10px;
-    font-size: 1.2rem;
-    box-shadow: 4px 4px 0 0 var(--design-brown);
     margin-right: 2rem;
-    font-family: 'Fraunces', 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-family: var(--h1-font-size);
 }
 
-.github-btn {
+.document-card .large-btn {
+    background-color: var(--design-green);
+}
+
+embed {
+    scrollbar-width: 0;
+}
+
+.small-btn {
     background-color: var(--background-cream);
     color: var(--design-brown);
     font-size: 1.8rem;
