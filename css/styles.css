@@ -1,0 +1,109 @@
+:root {
+    --design-brown: #635141;
+    --design-orange: #C85228;
+    --design-yellow: #D99B26;
+    --design-green: #4F6642;
+    --text-brown: #2B2118;
+    --background-cream: #F2EADC;
+    --header-font: 'Fraunces', 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    --body-font: 'Plus Jakarta Sans', Tahoma, Geneva, Verdana, sans-serif;
+
+
+}
+
+html {
+    background-color: var(--background-cream);
+    color: var(--text-brown);
+}
+
+h1 {
+    color: var(--background-cream);
+    font-size: 1.2rem;
+    font-family: var(--header-font);
+    padding-left: 1rem;
+}
+
+main, h2 {
+    font-family: var(--body-font);
+}
+
+.projects {
+}
+
+main {
+    padding: 2.5rem;
+}
+
+header {
+    background-color: var(--design-brown);
+    display: flex;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    right: 10px;
+    bottom: 0;
+    transform: translateY(50%);
+    width: 150px;
+    height: 150px;
+}
+
+.project-card {
+        box-shadow: 
+        5px 5px 0 0 var(--design-brown),
+        10px 10px 0 0 var(--design-orange),
+        15px 15px 0 0 var(--design-yellow);
+        margin-bottom: 2rem;
+}
+
+.project-card, main img {
+    border: 3px solid var(--design-brown);
+    border-radius: 20px;
+}
+
+img {
+    width: 160px;
+}
+
+ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.tag1 {
+    color: var(--design-green);
+}
+
+.tag2 {
+    color: var(--design-orange);
+}
+
+.project-card {
+    padding: 2rem 2rem;
+}
+
+.live-btn {
+    background-color: var(--design-orange);
+    color: var(--background-cream);
+    text-decoration: none;
+    border: 3px solid var(--design-brown);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 1.2rem;
+    box-shadow: 4px 4px 0 0 var(--design-brown);
+    margin-right: 2rem;
+    font-family: 'Fraunces', 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.github-btn {
+    background-color: var(--background-cream);
+    color: var(--design-brown);
+    font-size: 1.8rem;
+    border: 3px solid var(--design-brown);
+    box-shadow: 4px 4px 0 0 var(--design-brown);
+    border-radius: 10px;
+    padding: 2px;
+}
