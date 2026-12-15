@@ -20,7 +20,7 @@ This is my Portfolio 1 assignment at Noroff. I designed the page in Figma first,
 | ----------------------- | --------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
 | Rainy Days              | HTML, CSS             | [View](https://siri-annnoroff.github.io/html-css-siri-ann-d-nnestad/)    | [GitHub](https://github.com/Siri-AnnNoroff/html-css-siri-ann-d-nnestad)    |
 | Rainy Days JavaScript 1 | HTML, CSS, JavaScript | [View](https://siri-annnoroff.github.io/JavaScript-1-Course-Assignment/) | [GitHub](https://github.com/Siri-AnnNoroff/JavaScript-1-Course-Assignment) |
-| Semester Project 1      | HTML, CSS             | [View](YOUR-SEMESTER-PROJECT-LIVE-URL)                                   | [GitHub](https://github.com/Siri-AnnNoroff/Semester-project-1)             |
+| Semester Project 1      | HTML, CSS, JavaScript | [View](YOUR-SEMESTER-PROJECT-LIVE-URL)                                   | [GitHub](https://github.com/Siri-AnnNoroff/Semester-project-1)             |
 
 ## Built with
 
