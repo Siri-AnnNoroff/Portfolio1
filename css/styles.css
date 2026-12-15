@@ -1,6 +1,6 @@
 :root {
     --design-brown: #635141;
-    --design-orange: #C85228;
+    --design-orange: #b14721;
     --design-yellow: #D99B26;
     --design-green: #4F6642;
     --text-brown: #2B2118;
@@ -101,6 +101,11 @@ h1 {
 
 /*sections*/
 
+.signoff {
+    font-family: var(--header-font);
+    font-size: var(--h2-font-size);
+}
+
 .projects, .container {
     display: grid;
     grid-template-columns:  repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
@@ -120,10 +125,6 @@ h1 {
         calc(var(--card-box-shadow) *2) calc(var(--card-box-shadow) *2) 0 0 var(--design-orange),
         calc(var(--card-box-shadow) *3) calc(var(--card-box-shadow) *3) 0 0 var(--design-yellow);
     }
-
-.project-card:hover, .document-card:hover {
-    border: 5px solid var(--design-brown);
-}
 
 /*images*/
 
@@ -159,10 +160,8 @@ section img {
 }
 
 .tag3 {
-    color: var(--design-yellow);
-    font-weight: bold;
-    -webkit-text-stroke: 0.5px var(--text-brown);
-    
+    color: var(--text-brown);
+    font-weight: bold;    
 }
 
 /*CTAs*/
@@ -170,6 +169,7 @@ section img {
 .large-btn {
     background-color: var(--design-orange);
     color: var(--background-cream);
+    font-weight: bold;
     font-size: var(--btn-font-size);
     box-shadow: 4px 4px 0 0 var(--design-brown);
     text-decoration: none;
@@ -189,7 +189,7 @@ section img {
     border: 3px solid var(--design-brown);
     box-shadow: 4px 4px 0 0 var(--design-brown);
     border-radius: 10px;
-    padding: 2px;
+    padding: 3px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -220,19 +220,4 @@ section img {
     align-items: center;
     gap: var(--spacing-gap);
     margin-top: auto;
-}
-
-/*media*/
-
-@media (min-width: 600px) {
-    .introduction {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: var(--spacing-main);
-        align-items: center;
-    }
-
-    .introduction h2 {
-        grid-column: 1 / -1;
-    }
 }
